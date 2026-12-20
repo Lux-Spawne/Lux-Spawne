@@ -9,7 +9,7 @@ Currently studying for the Security+ and the Splunk Core User certifications. Th
 🛠️ **Tools I work with / Will be working with:** Cisco's Packet Tracer / Splunk
 
 📂 **Featured Projects:**
-- [Network Defense](link) — In this series, I am showing the step by step processes I took to secure a network.
+- [Network Defense](README.md) — In this series, I am showing the step by step processes I took to secure a network.
 <!-- - [Project 2 Name](link) — one-line description -->
 📝 **I write about what I learn:** You can find my notes in the "Lesson's Learned" document
 
