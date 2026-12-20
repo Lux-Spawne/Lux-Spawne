@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Keri 👋
 
-<!--
-**Lux-Spawne/Lux-Spawne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring cybersecurity analyst building hands-on skills through home labs and documented projects. 
+Currently studying for the Security+ and the Splunk Core User certifications. These projects are actively being worked on, you can follow my journey below!
 
-Here are some ideas to get you started:
+🔍 **Currently focused on / Will be focused on:** Building a secure network / SOC detection engineering
+ 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ **Tools I work with / Will be working with:** Cisco's Packet Tracer / Splunk
+
+📂 **Featured Projects:**
+- [Network Defense](link) — In this series, I am showing the step by step processes I took to secure a network.
+<!-- - [Project 2 Name](link) — one-line description -->
+📝 **I write about what I learn:** You can find my notes in the "Lesson's Learned" document
+
+📬 **Let's connect:** [[LinkedIn link]](https://www.linkedin.com/in/k-grigas/)
