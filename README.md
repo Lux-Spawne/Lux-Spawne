@@ -13,4 +13,4 @@ Currently studying for the Security+ and the Splunk Core User certifications. Th
 <!-- - [Project 2 Name](link) — one-line description -->
 📝 **I write about what I learn:** You can find my notes in the "Lesson's Learned" document
 
-📬 **Let's connect:** [[LinkedIn link]](https://www.linkedin.com/in/k-grigas/)
+📬 **Let's connect:** https://www.linkedin.com/in/k-grigas/
