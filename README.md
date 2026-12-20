@@ -11,6 +11,6 @@ Currently studying for the Security+ and the Splunk Core User certifications. Th
 📂 **Featured Project(s):**
 - [Network Defense](https://github.com/Lux-Spawne/Network-Defense-Portfolio/blob/main/README.md) — In this series, I am showing the step by step processes I took to secure a network.
 <!-- - [Project 2 Name](link) — one-line description -->
-📝 **I write about what I learn:** You can find my notes in the "Lesson's Learned" document
+📝 **I write about what I learn:** You can find my notes in the "Lesson's Learned" document for each respective project.
 
 📬 **Let's connect:** https://www.linkedin.com/in/k-grigas/
