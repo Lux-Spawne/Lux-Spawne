@@ -1,6 +1,6 @@
 ### Hi, I'm Keri 👋
 
-Aspiring cybersecurity analyst building hands-on skills through home labs and documented projects. 
+Aspiring cybersecurity analyst or SOC analyst building hands-on skills through home labs and documented projects. 
 Currently studying for the Security+ and the Splunk Core User certifications. These projects are actively being worked on, you can follow my journey below!
 
 🔍 **Currently focused on / Will be focused on:** Building a secure network / SOC detection engineering
