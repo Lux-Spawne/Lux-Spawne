@@ -1,4 +1,4 @@
-### Hi, I'm Keri 👋
+### 🦇 Hi, I'm Keri 🦇
 
 Aspiring cybersecurity analyst or SOC analyst building hands-on skills through home labs and documented projects. 
 Currently studying for the Security+ and the Splunk Core User certifications. These projects are actively being worked on, you can follow my journey below!
